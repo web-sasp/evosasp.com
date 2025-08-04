@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Asuntos Internos - S.A.S.P.</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f1f1f1;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    .logo {
+      max-width: 90px;
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .franja {
+      background-color: #004477;
+      color: white;
+      text-align: center;
+      padding: 12px 20px;
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .bloque-flex {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+
+    .bloque-flex img {
+      width: 40%;
+      border-radius: 6px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    }
+
+    .texto {
+      width: 60%;
+    }
+
+    .texto h2 {
+      color: #002244;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .texto p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 0;
+      text-align: center;
+    }
+
+    .faq {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+
+    .faq h2 {
+      color: #002244;
+      text-align: center;
+      margin-top: 0;
+    }
+
+    .faq-item {
+      margin-bottom: 20px;
+    }
+
+    .faq-item strong {
+      display: block;
+      color: #004477;
+      margin-bottom: 6px;
+    }
+
+    .volver {
+      text-align: left;
+      margin-top: 30px;
+    }
+
+    .btn {
+      background-color: #0077cc;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #005fa3;
+    }
+
+    footer {
+      background-color: #002244;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+      font-family: 'Lexend', sans-serif;
+    }
+
+    @media (max-width: 768px) {
+      .bloque-flex {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .texto, .bloque-flex img {
+        width: 100%;
+      }
+
+      .volver {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://i.imgur.com/x509icr.png" alt="Logo SASP" class="logo">
+    <h1 id="asuntos">Asuntos Internos</h1>
+  </header>
+
+  <div class="franja">
+    Integridad y transparencia en cada paso del deber.
+  </div>
+
+  <div class="container">
+
+    <div class="bloque-flex">
+      <img src="https://i.imgur.com/nENUWkK.png" alt="Imagen institucional 1">
+      <div class="texto">
+        <h2>FUNCIÓN Y RESPONSABILIDAD</h2>
+        <p>El Departamento de Asuntos Internos del SASP se encarga de investigar cualquier actuación que pueda vulnerar los principios, normas o códigos éticos del cuerpo. Nuestra prioridad es garantizar la integridad institucional y gestionar responsabilidades cuando sea necesario.</p>
+      </div>
+    </div>
+
+    <div class="bloque-flex" style="flex-direction: row-reverse;">
+      <img src="https://i.imgur.com/d1XTYsG.png" alt="Imagen institucional 2">
+      <div class="texto">
+        <h2>COMPROMISO CON LA TRANSPARENCIA</h2>
+        <p>Contamos con protocolos estrictos de actuación y protección de identidad. Cada denuncia es tratada con total seriedad, confidencialidad y diligencia por agentes especializados. Nuestro deber es servir a la verdad, al honor y al respeto de nuestro estado.</p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <h2>PREGUNTAS FRECUENTES</h2>
+
+      <div class="faq-item">
+        <strong>¿Puedo presentar una denuncia de forma anónima?</strong>
+        <li>Sí. Todas las denuncias se realizan de manera anónima, sin informar a nadie del departamento el procedente de la misma. Garantizamos la protección de la identidad bajo cualquier circunstancia.</li>
+      </div>
+
+      <div class="faq-item">
+        <strong>¿Qué tipo de conductas investiga Asuntos Internos?</strong>
+        <li>Investigamos cualquier conducta que vulnere los principios éticos, abusos de poder, corrupción, negligencia grave o actos que puedan dañar la imagen institucional.</li>
+      </div>
+
+      <div class="faq-item">
+        <strong>¿Se sanciona automáticamente a un agente denunciado?</strong>
+        <li>No. Cada caso es evaluado minuciosamente. Solo se aplican medidas disciplinarias si se determina responsabilidad tras el proceso de investigación.</li>
+      </div>
+
+      <div class="faq-item">
+        <strong>¿Puedo hacer seguimiento del estado de una denuncia?</strong>
+        <li>Una vez se denuncia a un agente del departamento, el estado de la misma nos encargamos de manera interna solamente los agentes pertenecientes a este apartado, reservándose el derecho de informar sobre la misma o si se ha tomado una resolución del caso.</li>     </div>
+    </div>
+
+    <div class="volver">
+      <a href="index.html" class="btn">🡰 Volver a la página de inicio</a>
+    </div>
+
+  </div>
+
+  <footer style="background-color:#002244; color:white; text-align:center; padding:15px; font-size:14px; margin-top: 40px;">
+    &copy; Página web desarrollada por Gallegoo - Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
